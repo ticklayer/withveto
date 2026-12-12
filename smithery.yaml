@@ -1,0 +1,6 @@
+runtime: remote
+url: https://withveto.com/mcp
+protocolVersion: "2025-03-26"
+startCommand:
+  type: http
+  url: https://withveto.com/mcp

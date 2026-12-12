@@ -1,0 +1,59 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.withveto/veto",
+  "title": "Veto Supply-Chain Security Gatekeeper",
+  "description": "Deterministic supply-chain gatekeeper (MCP 2025-03-26): 13 lockfiles, slopsquat, SPDX & Ed25519.",
+  "version": "1.1.0",
+  "websiteUrl": "https://withveto.com",
+  "repository": {
+    "url": "https://github.com/ticklayer/withveto",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://withveto.com/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "protocolVersion": "2025-03-26",
+      "tools": [
+        "veto_check_package",
+        "veto_gate_manifest",
+        "veto_gate_diff",
+        "veto_check_slopsquat",
+        "veto_check_license",
+        "veto_lookup_cve",
+        "veto_suggest_substitute"
+      ],
+      "manifests": [
+        "package.json",
+        "package-lock.json",
+        "pnpm-lock.yaml",
+        "yarn.lock",
+        "bun.lock",
+        "requirements.txt",
+        "pyproject.toml",
+        "uv.lock",
+        "poetry.lock",
+        "Cargo.toml",
+        "Cargo.lock",
+        "go.mod",
+        "go.sum"
+      ],
+      "endpoints": {
+        "gate": "https://withveto.com/v1/gate",
+        "gateDiff": "https://withveto.com/v1/gate/diff",
+        "gatePr": "https://withveto.com/v1/gate/pr",
+        "verifyChain": "https://withveto.com/v1/receipts/verify-chain",
+        "verifyReceipt": "https://withveto.com/v1/receipts/verify",
+        "receiptsExport": "https://withveto.com/v1/receipts?format=jsonl",
+        "jwks": "https://withveto.com/.well-known/jwks.json",
+        "search": "https://withveto.com/.well-known/search",
+        "docs": "https://withveto.com/docs",
+        "pricing": "https://withveto.com/pricing"
+      }
+    }
+  }
+}
