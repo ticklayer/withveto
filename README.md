@@ -1,5 +1,7 @@
 # Veto (`withveto.com`)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ticklayer-withveto-43842641/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ticklayer-withveto-43842641)
+
 [![Veto Supply-Chain Verdict](https://withveto.com/badge/npm/lodash.svg)](https://withveto.com/pkg/npm/lodash)
 [![MCP Endpoint](https://img.shields.io/badge/MCP-2025--03--26%20Streamable%20HTTP-00e599?style=flat&labelColor=0b0f16)](https://withveto.com/mcp)
 
